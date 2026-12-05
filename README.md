@@ -19,6 +19,7 @@ AI and data engineer. I build AI products end to end on my own stack — retriev
 
 ## Selected work
 
+- [batchgate](https://github.com/mkirshad/batchgate) — block bad data batches on broken rules, not on ordinary change: learns the rules that held in every past batch, freezes them, and gates each new load. On PyPI (`pip install batchgate`), tested on pandas 1.5, 2 and 3.
 - [grounded-rag-engine](https://github.com/mkirshad/grounded-rag-engine) — a grounded-or-silent RAG engine: hybrid BGE-M3 + SQLite FTS5 retrieval, provenance-first ingestion, MCP connector, built demo KB.
 - [sms-semantic-filter](https://github.com/mkirshad/sms-semantic-filter) — filter SMS by meaning, not keywords: local embeddings + local LLM, byte-preserving XML round-trip.
 - [DLMS-COSEM-Smart-Energy-Meter-Library](https://github.com/mkirshad/DLMS-COSEM-Smart-Energy-Meter-Library) — DLMS/COSEM library used in a production MDC/MDM for smart energy meters.
